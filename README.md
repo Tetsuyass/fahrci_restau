@@ -29,3 +29,7 @@ npm run dev
 ## Auteurs
 
 Thibaut MINARD, Vincent HOEBLER, Nikola TODOROVIC, Ismael DIALLO
+
+Repo git : https://github.com/Tetsuyass/fahrci_restau
+
+# CE REPO EST UN CLONE D'UN REPO CASSé DONC UNE SEULE PERSONNE A FAIT TOUS LES COMMITS. TOUS LES MEMBRES DU GROUPE ONT TRAVAILLéS
