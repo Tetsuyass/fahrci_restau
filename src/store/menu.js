@@ -1,0 +1,22 @@
+export const menu = [
+    { nom_plat: 'Tteokbokki', prix: 8.50, img_path: '#', description: 'Gâteaux de riz épicés dans une sauce gochujang.', ingredients: ['riz', 'gochujang', 'sucre'], badges: ['épicé'] },
+    { nom_plat: 'Kimchi', prix: 4.00, img_path: '#', description: 'Chou fermenté épicé, incontournable coréen.', ingredients: ['chou', 'piment', 'ail'], badges: ['vegan'] },
+    { nom_plat: 'Bibimbap', prix: 11.90, img_path: '#', description: 'Bol de riz avec légumes variés et œuf.', ingredients: ['riz', 'légumes', 'œuf'], badges: ['healthy'] },
+    { nom_plat: 'Japchae', prix: 9.50, img_path: '#', description: 'Nouilles de patate douce sautées aux légumes.', ingredients: ['nouilles', 'carotte', 'soja'], badges: [] },
+    { nom_plat: 'Hotteok', prix: 5.00, img_path: '#', description: 'Pancake sucré fourré au sucre et noix.', ingredients: ['farine', 'sucre', 'noix'], badges: ['dessert'] },
+    { nom_plat: 'Corn Dog coréen', prix: 6.50, img_path: '#', description: 'Saucisse panée avec fromage fondant.', ingredients: ['saucisse', 'fromage', 'panure'], badges: ['fromage'] },
+    { nom_plat: 'Poulet frit', prix: 12.00, img_path: '#', description: 'Poulet croustillant avec sauce sucrée-épicée.', ingredients: ['poulet', 'farine', 'sauce'], badges: ['best-seller'] },
+    { nom_plat: 'Ramyeon', prix: 7.90, img_path: '#', description: 'Soupe de nouilles instantanées revisitée.', ingredients: ['nouilles', 'bouillon', 'œuf'], badges: [] },
+    { nom_plat: 'Mandu', prix: 6.00, img_path: '#', description: 'Raviolis coréens vapeur ou frits.', ingredients: ['pâte', 'viande', 'chou'], badges: [] },
+    { nom_plat: 'Kimbap', prix: 7.50, img_path: '#', description: 'Rouleaux de riz garnis façon coréenne.', ingredients: ['riz', 'algue', 'légumes'], badges: [] },
+    { nom_plat: 'Dakgalbi', prix: 13.50, img_path: '#', description: 'Poulet sauté épicé avec légumes.', ingredients: ['poulet', 'chou', 'piment'], badges: ['épicé'] },
+    { nom_plat: 'Sundubu Jjigae', prix: 11.00, img_path: '#', description: 'Ragoût de tofu épicé.', ingredients: ['tofu', 'piment', 'bouillon'], badges: ['épicé'] },
+    { nom_plat: 'Bulgogi', prix: 14.00, img_path: '#', description: 'Bœuf mariné grillé.', ingredients: ['bœuf', 'soja', 'sucre'], badges: ['best-seller'] },
+    { nom_plat: 'Samgyeopsal', prix: 15.00, img_path: '#', description: 'Poitrine de porc grillée.', ingredients: ['porc', 'ail', 'sésame'], badges: [] },
+    { nom_plat: 'Jjajangmyeon', prix: 10.50, img_path: '#', description: 'Nouilles sauce haricot noir.', ingredients: ['nouilles', 'haricot noir', 'porc'], badges: [] },
+    { nom_plat: 'Bingsu', prix: 8.00, img_path: '#', description: 'Dessert glacé coréen.', ingredients: ['glace', 'lait', 'fruits'], badges: ['dessert'] },
+    { nom_plat: 'Odeng', prix: 5.50, img_path: '#', description: 'Brochettes de poisson en bouillon.', ingredients: ['poisson', 'bouillon'], badges: [] },
+    { nom_plat: 'Gimbap fromage', prix: 8.00, img_path: '#', description: 'Version gourmande au fromage.', ingredients: ['riz', 'fromage', 'algue'], badges: ['fromage'] },
+    { nom_plat: 'Tteok skewers', prix: 6.50, img_path: '#', description: 'Brochettes de riz grillé sucré-épicé.', ingredients: ['riz', 'sauce', 'sucre'], badges: ['épicé'] },
+    { nom_plat: 'Patbingsu chocolat', prix: 8.50, img_path: '#', description: 'Glace pilée avec chocolat.', ingredients: ['glace', 'chocolat', 'lait'], badges: ['dessert'] }
+];
